@@ -1,0 +1,15 @@
+id,config,workload,node,block,flop,bit,type,cycle,outcome,causes,first_cause,latency,diff,run_cycles,wall_ms
+0,tile,m1,0,wbuf_mem.sram,u_mesh.g_y[0].g_x[0].u_t.u_core.u_wbuf.u_mem.mem[108],222,flip,2214,detected,wbuf_ce@0,wbuf_ce@0,446,0,3904,2709
+4,tile,m1,0,neo_mac_core,u_mesh.g_y[0].g_x[0].u_t.u_core.u_dp.u_core.u_array.g_row[4].g_col[2].g_data.u_pe.w_q,3,sa0,221,detected,array_abft@0+acc_abft@0,array_abft@0,1840,36,3904,3238
+8,tile,m1,3,tile_nic.sram,u_mesh.g_y[1].g_x[1].u_t.u_nic.u_dfifo.mem[20],55,flip,2677,masked,,,,0,3904,2768
+12,tile,m1,0,act_feeder.sram,u_mesh.g_y[0].g_x[0].u_t.u_core.u_dp.u_feeder.u_mem.mem[105],215,flip,82,masked,,,,0,3904,2707
+16,tile,m1,3,tile_nic,u_mesh.g_y[1].g_x[1].u_t.u_nic.stage[1],25,sa0,1357,masked,,,,0,3904,3119
+20,tile,m1,2,tile_nic,u_mesh.g_y[1].g_x[0].u_t.u_nic.lb_flit,135,sa0,309,masked,,,,0,3904,3305
+24,tile,m1,0,neo_mac_core,u_mesh.g_y[0].g_x[0].u_t.u_core.u_dp.u_core.u_skew.g_dense.g_row[15].g_rn.u_dl.pipe[12],3,sa0,587,dangerous,,,,288,3904,3295
+28,tile,m1,0,acc_bank,u_mesh.g_y[0].g_x[0].u_t.u_core.u_dp.u_acc.new_q,166,sa1,1420,masked,,,,0,3904,3197
+32,tile,m1,1,sram_bank.macro,u_mesh.g_y[0].g_x[1].u_t.u_bank.u_bank.u_mem.rdata,17,flip,310,masked,,,,0,3904,2764
+36,tile,m1,0,tile_nic,u_mesh.g_y[0].g_x[0].u_t.u_nic.txc_words,132,sa1,2695,detected,crc_err@1,crc_err@1,1175,0,3904,2913
+40,tile,m1,2,sram_bank.sram,u_mesh.g_y[1].g_x[0].u_t.u_bank.u_bank.u_mem.mem[83],139,flip,1654,masked,,,,0,3904,2695
+44,tile,m1,0,act_feeder.sram,u_mesh.g_y[0].g_x[0].u_t.u_core.u_dp.u_feeder.u_mem.mem[57],103,flip,3320,masked,,,,0,3904,2758
+48,tile,m1,0,neo_core,u_mesh.g_y[0].g_x[0].u_t.u_core.u_vec.xm[1],8,flip,1331,masked,,,,0,3904,2726
+52,tile,m1,0,neo_mac_core,u_mesh.g_y[0].g_x[0].u_t.u_core.u_dp.u_core.u_array.g_row[0].g_col[0].g_data.u_pe.p_out,18,sa0,2171,detected,array_abft@0+acc_abft@0,array_abft@0,64,36,3904,3041
